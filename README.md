@@ -129,8 +129,6 @@ Ensure `.env` is declared under the `assets` section in `pubspec.yaml` (already 
 ## State Management & Routing
 
 - State is managed reactively using **Riverpod** providers (`ref.watch`, `ref.read`, and state notifiers).
-- Routing is defined declaratively using **GoRouter** in `lib/core/router/app_router.dart`, supporting deep linking and programmatic navigation.
-
 ---
 
 ## License
