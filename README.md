@@ -87,19 +87,6 @@ Before running the application, ensure the following are installed:
 
 ---
 
-## Environment Configuration
-
-Create a `.env` file in the root directory and configure the necessary credentials:
-
-```env
-SUPABASE_URL=your_supabase_project_url
-SUPABASE_ANON_KEY=your_supabase_anon_key
-TMDB_API_KEY=your_tmdb_api_key_if_applicable
-```
-
-
----
-
 ## Getting Started
 
 1. **Clone the repository**:
