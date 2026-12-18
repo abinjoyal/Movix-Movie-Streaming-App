@@ -97,7 +97,6 @@ SUPABASE_ANON_KEY=your_supabase_anon_key
 TMDB_API_KEY=your_tmdb_api_key_if_applicable
 ```
 
-Ensure `.env` is declared under the `assets` section in `pubspec.yaml` (already configured).
 
 ---
 
