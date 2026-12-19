@@ -112,10 +112,6 @@ Before running the application, ensure the following are installed:
 
 ---
 
-## State Management & Routing
-
-- State is managed reactively using **Riverpod** providers (`ref.watch`, `ref.read`, and state notifiers).
----
 
 ## License
 
